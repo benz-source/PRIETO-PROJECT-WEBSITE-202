@@ -1,0 +1,187 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: sans-serif;
+      background: url(japan.png) center/cover no-repeat;
+    color: #F6F1EB;
+    line-height: 1.6;
+    border:50;
+}
+header{
+    background-color: black;
+    color: white;
+    padding: 1 rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+  header img{
+    height: 60px;
+    width: 70px;
+    
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: Background 0.3s, color 0.3s;
+}
+nav a:hover{
+    background-color: orange;
+    color:#fff;
+    border-radius: 30px;
+}
+section {
+      padding: 2rem;
+    }
+
+    #home {
+      background: url(japan.png) center/cover no-repeat;
+      color: white;
+      text-shadow: 1px 1px 4px #000;
+      height: 550px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      color: 	#F6F1EB;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background-color: rebeccapurple;
+      border: 20px solid #9E1B32;
+      border-radius: 20px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    article {
+      margin-bottom: 1rem;
+    }
+
+    .gallery, .image-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .gallery figure, .image-grid img {
+      width: 200px;
+    }
+
+    figure img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .card-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+/* ------------------------------------------------------- */
+/* Footer */
+
+.footer{
+    background-color: #333;
+    font-family: 'Play', sans-serif;
+    text-align:center;
+    padding: 10px 0px;
+}
+
+.footer .row{
+    width:100%;
+    color:gray;
+    font-size:0.8em;
+}
+
+.footer .row a{
+    text-decoration:none;
+    color:gray;
+    transition:0.5s;
+}
+
+.footer .row a:hover{
+    color: black;
+}
+
+.footer .row ul li{
+    display:inline-block;
+    margin:0px 30px;
+}
+
+.footer .row img{
+    height: 25px;
+    width: auto;
+    gap: 10px;
+}
+
+/* ------------------------------------------------------- */
+/* God Info */
+
+.story-container .godinfo1{
+  margin: 30px;
+  display: flex;
+}
+
+.image-section img{
+  align-items: center;
+  justify-content: center;
+  /* max-height: 500px; */
+  max-width: 400px;
+}
+
+.text-section{
+
+  margin-left: 20px;
+}
+
+.story-container{
+  border: solid;
+  z-index: 4;
+  background-color:#DDB0A0;
+;
+  border-radius: 5px;
+  margin: 20px 20px;
+}
